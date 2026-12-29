@@ -1,0 +1,77 @@
+{
+  "id": "github:ramones8073/cytv-home-theme:horizont",
+  "title": "Horizont (Oli)",
+  "description": "Ruhiger Startbildschirm im Atmosphere-Stil: Bergfoto, zurückhaltende Kacheln und aufgehellte, entsättigte App-Logos.",
+  "author": {
+    "name": "Oliver",
+    "url": "https://github.com/Ramones8073"
+  },
+  "themeVersion": "1.0.0",
+  "layout": {
+    "preset": "dock-grid",
+    "columns": 5,
+    "spacingScale": 1,
+    "textScale": 1,
+    "focusScale": 1.1
+  },
+  "defaults": {
+    "wallpaperAssetId": "wallpaper",
+    "dim": 0.4,
+    "accent": "#6ec7d6"
+  },
+  "assets": [
+    {
+      "id": "wallpaper",
+      "path": "assets/wallpaper.jpg",
+      "mediaType": "image/jpeg",
+      "width": 1920,
+      "height": 1080,
+      "size": 481495,
+      "sha256": "2c6cee6dfa388569175d7ac55957a35b5e027cf0e761c486a8f95db640d75de6"
+    },
+    {
+      "id": "preview",
+      "path": "assets/preview.jpg",
+      "mediaType": "image/jpeg",
+      "width": 960,
+      "height": 540,
+      "size": 64109,
+      "sha256": "3313a96fdefd372378c8ee60b915e36d03f04bbb10e3a2da437473a173ad3438"
+    }
+  ],
+  "previewAssetId": "preview",
+  "license": {
+    "identifier": "MIT",
+    "textPath": "LICENSE.txt",
+    "creditsPath": "CREDITS.txt"
+  },
+  "source": {
+    "repository": "https://github.com/Ramones8073/cytv-home-theme",
+    "commit": "0000000000000000000000000000000000000000"
+  },
+  "schemaVersion": 1,
+  "themeApiVersion": 1,
+  "requires": {
+    "minimumHomeVersion": "1.13.3",
+    "capabilities": [
+      "modern-icon-css-v1"
+    ]
+  },
+  "rules": {
+    "path": "rules.json",
+    "size": 1560,
+    "sha256": "37ddc975abb64b66c93d0f625c320302c3ca3a475c70c8e481623577c8f18cbc"
+  },
+  "documents": [
+    {
+      "path": "LICENSE.txt",
+      "size": 1063,
+      "sha256": "fcacf4a849ee8870f5c70d6757ed0c8aeac818071198cc19232daa09230550cc"
+    },
+    {
+      "path": "CREDITS.txt",
+      "size": 136,
+      "sha256": "1eed17f16d66abbc073cff6f085e5df3af83c7354dc8d24c0ee6e804331f2c60"
+    }
+  ]
+}
