@@ -6,7 +6,7 @@
     "name": "Oliver",
     "url": "https://github.com/Ramones8073"
   },
-  "themeVersion": "1.2.0",
+  "themeVersion": "1.3.0",
   "layout": {
     "preset": "scenic-grid",
     "columns": 7,
@@ -75,8 +75,8 @@
   },
   "rules": {
     "path": "rules.json",
-    "size": 1760,
-    "sha256": "d1c5a0a58b1bf4da74865f3a662448f78978b8bc663217fbdc9908ed76d95ee8"
+    "size": 3388,
+    "sha256": "23a403cfd9276b6b222d227cbe69112548c34e5d63ac04f589d6430ada0e78ab"
   },
   "documents": [
     {
