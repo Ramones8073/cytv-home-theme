@@ -1,22 +1,37 @@
 {
   "id": "github:ramones8073/cytv-home-theme:horizont",
   "title": "Horizont (Oli)",
-  "description": "Ruhiger Startbildschirm im Atmosphere-Stil: Bergfoto, zurückhaltende Kacheln und aufgehellte, entsättigte App-Logos.",
+  "description": "Ruhiger Startbildschirm im Atmosphere-Stil: Niesen mit Thunersee in der Dämmerung, zurückhaltende Kacheln und aufgehellte, entsättigte App-Logos.",
   "author": {
     "name": "Oliver",
     "url": "https://github.com/Ramones8073"
   },
-  "themeVersion": "1.0.0",
+  "themeVersion": "1.1.0",
   "layout": {
-    "preset": "dock-grid",
-    "columns": 5,
+    "preset": "scenic-grid",
+    "columns": 7,
     "spacingScale": 1,
     "textScale": 1,
-    "focusScale": 1.1
+    "focusScale": 1.1,
+    "allowColumnOverride": false,
+    "ribbon": {
+      "left": 112,
+      "right": 112,
+      "bottom": 72,
+      "cardHeight": 110,
+      "gap": 40,
+      "skewDeg": 0,
+      "focusLift": 0,
+      "iconScale": 1,
+      "shortcuts": "header",
+      "edgeNavigation": "wrap",
+      "labels": "below",
+      "showClock": true
+    }
   },
   "defaults": {
     "wallpaperAssetId": "wallpaper",
-    "dim": 0.4,
+    "dim": 0.1,
     "accent": "#6ec7d6"
   },
   "assets": [
@@ -24,10 +39,10 @@
       "id": "wallpaper",
       "path": "assets/wallpaper.jpg",
       "mediaType": "image/jpeg",
-      "width": 1920,
-      "height": 1080,
-      "size": 481495,
-      "sha256": "2c6cee6dfa388569175d7ac55957a35b5e027cf0e761c486a8f95db640d75de6"
+      "width": 2048,
+      "height": 1152,
+      "size": 748541,
+      "sha256": "94f934f19347a8e290a4cd8c7461da9372ac481c9225399f1e312067eafdde23"
     },
     {
       "id": "preview",
@@ -35,8 +50,8 @@
       "mediaType": "image/jpeg",
       "width": 960,
       "height": 540,
-      "size": 64109,
-      "sha256": "3313a96fdefd372378c8ee60b915e36d03f04bbb10e3a2da437473a173ad3438"
+      "size": 93881,
+      "sha256": "6488aa894b52f1ad70270c17a573b34fc21cccb818ceda7c157f52b932e6f2c7"
     }
   ],
   "previewAssetId": "preview",
@@ -54,7 +69,8 @@
   "requires": {
     "minimumHomeVersion": "1.0.0",
     "capabilities": [
-      "modern-icon-css-v1"
+      "modern-icon-css-v1",
+      "ribbon-layout-v1"
     ]
   },
   "rules": {
@@ -70,8 +86,8 @@
     },
     {
       "path": "CREDITS.txt",
-      "size": 136,
-      "sha256": "1eed17f16d66abbc073cff6f085e5df3af83c7354dc8d24c0ee6e804331f2c60"
+      "size": 413,
+      "sha256": "a3dbaf5659c6460f13701e34fb47cbdc7f2b7e5bc253ce2568e40ee957b097b0"
     }
   ]
 }

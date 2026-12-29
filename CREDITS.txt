@@ -1,2 +1,6 @@
-Wallpaper photograph by Cristina Gottardi (Unsplash), used under the Unsplash License.
+Wallpaper and preview: photograph of the Niesen and Lake Thun, found on Goodfon
+(uploader "maxima"), cropped, darkened and desaturated.
+Source: https://www.goodfon.com/landscapes/wallpaper-lake-thun-niesen-mountain-bernese-alps-switzerland-tunskoe-o.html
+The photograph is NOT covered by the MIT license of this theme. All rights
+remain with its copyright holder.
 Theme built with the Clean Your TV author tools.
