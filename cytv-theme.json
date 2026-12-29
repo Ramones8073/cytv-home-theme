@@ -6,7 +6,7 @@
     "name": "Oliver",
     "url": "https://github.com/Ramones8073"
   },
-  "themeVersion": "1.1.0",
+  "themeVersion": "1.2.0",
   "layout": {
     "preset": "scenic-grid",
     "columns": 7,
@@ -15,8 +15,8 @@
     "focusScale": 1.1,
     "allowColumnOverride": false,
     "ribbon": {
-      "left": 112,
-      "right": 112,
+      "left": 100,
+      "right": 124,
       "bottom": 72,
       "cardHeight": 110,
       "gap": 40,
@@ -75,8 +75,8 @@
   },
   "rules": {
     "path": "rules.json",
-    "size": 1560,
-    "sha256": "37ddc975abb64b66c93d0f625c320302c3ca3a475c70c8e481623577c8f18cbc"
+    "size": 1760,
+    "sha256": "d1c5a0a58b1bf4da74865f3a662448f78978b8bc663217fbdc9908ed76d95ee8"
   },
   "documents": [
     {
