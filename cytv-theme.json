@@ -52,7 +52,7 @@
   "schemaVersion": 1,
   "themeApiVersion": 1,
   "requires": {
-    "minimumHomeVersion": "1.13.3",
+    "minimumHomeVersion": "1.0.0",
     "capabilities": [
       "modern-icon-css-v1"
     ]
